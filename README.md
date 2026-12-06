@@ -37,7 +37,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sandy_heron_7722), committ
 | [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Easy | 2026-08-05 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Medium | 2026-08-05 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-08-05 |
-| [The Fallback Layer](./practice/python/the-fallback-layer) | Python | Easy | 2026-08-05 |
+| [The Fallback Layer](./practice/python/the-fallback-layer) | Python | Medium | 2026-08-05 |
 | [Char Profile](./practice/python/char-profile) | Python | Easy | 2026-08-05 |
 | [Letters in the Noise](./practice/python/letters-in-the-noise) | Python | Hard | 2026-08-05 |
 | [Birds of a Feather](./practice/python/birds-of-a-feather) | Python | Medium | 2026-08-05 |
