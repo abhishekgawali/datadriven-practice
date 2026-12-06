@@ -50,7 +50,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sandy_heron_7722), committ
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Easy | 2026-07-29 |
 | [The Sequel Spotter](./practice/python/the-sequel-spotter) | Python | Easy | 2026-07-28 |
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-07-28 |
-| [The Complement Hunt](./practice/python/the-complement-hunt) | Python | Easy | 2026-07-27 |
+| [The Complement Hunt](./practice/python/the-complement-hunt) | Python | Medium | 2026-07-27 |
 | [Messages Containing Keyword](./practice/sql/messages-containing-keyword) | SQL | Easy | 2026-07-27 |
 | [The Ones That Count](./practice/python/the-ones-that-count) | Python | Easy | 2026-07-26 |
 | [Consistent High-Quantity Revenue](./practice/sql/consistent-high-quantity-revenue) | SQL | Medium | 2026-07-26 |
