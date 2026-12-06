@@ -2,7 +2,7 @@
 
 *Every door has a guest list.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_bouncer)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_bouncer)
 
 ## How it went
 
