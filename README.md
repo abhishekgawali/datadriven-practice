@@ -25,7 +25,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sandy_heron_7722), committ
 | [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-08-05 |
 | [Inactive Users in Date Range](./practice/sql/inactive-users-in-date-range) | SQL | Medium | 2026-08-05 |
 | [Highest and Lowest Cloud Costs](./practice/sql/highest-and-lowest-cloud-costs) | SQL | Medium | 2026-08-05 |
-| [First Migration Record](./practice/sql/first-migration-record) | SQL | Easy | 2026-08-05 |
+| [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-08-05 |
 | [Duplicated User Event Messages](./practice/sql/duplicated-user-event-messages) | SQL | Hard | 2026-08-05 |
 | [Device Type Serving Most Users](./practice/sql/device-type-serving-most-users) | SQL | Medium | 2026-08-05 |
 | [Both Ways](./practice/sql/both-ways) | SQL | Medium | 2026-08-05 |
