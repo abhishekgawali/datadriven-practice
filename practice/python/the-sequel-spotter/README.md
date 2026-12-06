@@ -2,7 +2,7 @@
 
 *Spot the sequels hiding in the catalog.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_sequel_spotter)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_sequel_spotter)
 
 ## How it went
 
