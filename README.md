@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sandy_heron_7722), committ
 | [Highest and Lowest Cloud Costs](./practice/sql/highest-and-lowest-cloud-costs) | SQL | Medium | 2026-08-05 |
 | [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-08-05 |
 | [The Second Send](./practice/sql/the-second-send) | SQL | Hard | 2026-08-05 |
-| [Device Type Serving Most Users](./practice/sql/device-type-serving-most-users) | SQL | Medium | 2026-08-05 |
+| [Nearly the Favorite](./practice/sql/nearly-the-favorite) | SQL | Medium | 2026-08-05 |
 | [Both Ways](./practice/sql/both-ways) | SQL | Medium | 2026-08-05 |
 | [Parallel Traces](./practice/sql/parallel-traces) | SQL | Hard | 2026-08-05 |
 | [The Heavy Hitters](./practice/sql/the-heavy-hitters) | SQL | Medium | 2026-08-05 |
