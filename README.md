@@ -32,7 +32,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sandy_heron_7722), committ
 | [Parallel Traces](./practice/sql/parallel-traces) | SQL | Hard | 2026-08-05 |
 | [The Heavy Hitters](./practice/sql/the-heavy-hitters) | SQL | Medium | 2026-08-05 |
 | [Echo Chamber](./practice/sql/echo-chamber) | SQL | Hard | 2026-08-05 |
-| [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-08-05 |
+| [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-08-05 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-08-05 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-08-05 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-08-05 |
