@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sandy_heron_7722), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-11-15 |
+| [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-11-15 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-11-15 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-11-15 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-11-15 |
