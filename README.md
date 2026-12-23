@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sandy_heron_7722), committ
 | [Longest Deploy With Full Identifier](./practice/sql/longest-deploy-with-full-identifier) | SQL | Medium | 2026-08-05 |
 | [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-08-05 |
 | [Inactive Users in Date Range](./practice/sql/inactive-users-in-date-range) | SQL | Medium | 2026-08-05 |
-| [Highest and Lowest Cloud Costs](./practice/sql/highest-and-lowest-cloud-costs) | SQL | Medium | 2026-08-05 |
+| [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-08-05 |
 | [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-08-05 |
 | [The Second Send](./practice/sql/the-second-send) | SQL | Hard | 2026-08-05 |
 | [Nearly the Favorite](./practice/sql/nearly-the-favorite) | SQL | Medium | 2026-08-05 |
