@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sandy_heron_7722), committ
 | [The Squeeze](./practice/python/the-squeeze) | Python | Hard | 2026-10-31 |
 | [The Bouncer](./practice/python/the-bouncer) | Python | Hard | 2026-09-01 |
 | [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-08-22 |
-| [Weekly Build Status Report](./practice/sql/weekly-build-status-report) | SQL | Hard | 2026-08-18 |
+| [A Week of Endings](./practice/sql/a-week-of-endings) | SQL | Hard | 2026-08-18 |
 | [The Bit Counter](./practice/python/the-bit-counter) | Python | Easy | 2026-08-18 |
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-08-18 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-08-05 |
