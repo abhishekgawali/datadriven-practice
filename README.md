@@ -25,7 +25,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sandy_heron_7722), committ
 | [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-08-05 |
 | [Gone for the Summer](./practice/sql/gone-for-the-summer) | SQL | Medium | 2026-08-05 |
 | [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-08-05 |
-| [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-08-05 |
+| [Never the Same Again](./practice/sql/never-the-same-again) | SQL | Medium | 2026-08-05 |
 | [The Second Send](./practice/sql/the-second-send) | SQL | Hard | 2026-08-05 |
 | [Nearly the Favorite](./practice/sql/nearly-the-favorite) | SQL | Medium | 2026-08-05 |
 | [Both Ways](./practice/sql/both-ways) | SQL | Medium | 2026-08-05 |
