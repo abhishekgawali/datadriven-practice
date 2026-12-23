@@ -41,7 +41,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sandy_heron_7722), committ
 | [Cast of Characters](./practice/python/cast-of-characters) | Python | Easy | 2026-08-05 |
 | [Letters in the Noise](./practice/python/letters-in-the-noise) | Python | Hard | 2026-08-05 |
 | [Birds of a Feather](./practice/python/birds-of-a-feather) | Python | Medium | 2026-08-05 |
-| [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-08-05 |
+| [The Wrong Month](./practice/sql/the-wrong-month) | SQL | Medium | 2026-08-05 |
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-08-03 |
 | [The Whole Wish List](./practice/python/the-whole-wish-list) | Python | Medium | 2026-07-31 |
 | [What the Card Remembers](./practice/python/what-the-card-remembers) | Python | Hard | 2026-07-31 |
