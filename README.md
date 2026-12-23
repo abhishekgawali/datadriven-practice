@@ -43,7 +43,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sandy_heron_7722), committ
 | [Birds of a Feather](./practice/python/birds-of-a-feather) | Python | Medium | 2026-08-05 |
 | [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-08-05 |
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-08-03 |
-| [Record Filter](./practice/python/record-filter) | Python | Medium | 2026-07-31 |
+| [The Whole Wish List](./practice/python/the-whole-wish-list) | Python | Medium | 2026-07-31 |
 | [What the Card Remembers](./practice/python/what-the-card-remembers) | Python | Hard | 2026-07-31 |
 | [Largest CDN Response](./practice/sql/largest-cdn-response) | SQL | Easy | 2026-07-31 |
 | [Nobody We Know](./practice/sql/nobody-we-know) | SQL | Medium | 2026-07-30 |
