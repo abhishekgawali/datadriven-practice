@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sandy_heron_7722), committ
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-08-05 |
 | [Regional Sales Growth QoQ](./practice/sql/regional-sales-growth-qoq) | SQL | Hard | 2026-08-05 |
 | [Longest Deploy With Full Identifier](./practice/sql/longest-deploy-with-full-identifier) | SQL | Medium | 2026-08-05 |
-| [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-08-05 |
+| [The Last Migration](./practice/sql/the-last-migration) | SQL | Easy | 2026-08-05 |
 | [Gone for the Summer](./practice/sql/gone-for-the-summer) | SQL | Medium | 2026-08-05 |
 | [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-08-05 |
 | [Never the Same Again](./practice/sql/never-the-same-again) | SQL | Medium | 2026-08-05 |
