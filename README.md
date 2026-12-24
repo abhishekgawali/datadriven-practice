@@ -20,7 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sandy_heron_7722), committ
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-08-18 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-08-05 |
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-08-05 |
-| [Regional Sales Growth QoQ](./practice/sql/regional-sales-growth-qoq) | SQL | Hard | 2026-08-05 |
+| [When the Weather Turns](./practice/sql/when-the-weather-turns) | SQL | Hard | 2026-08-05 |
 | [Slow Company](./practice/sql/slow-company) | SQL | Medium | 2026-08-05 |
 | [The Last Migration](./practice/sql/the-last-migration) | SQL | Easy | 2026-08-05 |
 | [Gone for the Summer](./practice/sql/gone-for-the-summer) | SQL | Medium | 2026-08-05 |
