@@ -45,7 +45,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sandy_heron_7722), committ
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-08-03 |
 | [The Whole Wish List](./practice/python/the-whole-wish-list) | Python | Medium | 2026-07-31 |
 | [What the Card Remembers](./practice/python/what-the-card-remembers) | Python | Hard | 2026-07-31 |
-| [Largest CDN Response](./practice/sql/largest-cdn-response) | SQL | Easy | 2026-07-31 |
+| [Heavy Delivery](./practice/sql/heavy-delivery) | SQL | Easy | 2026-07-31 |
 | [Nobody We Know](./practice/sql/nobody-we-know) | SQL | Medium | 2026-07-30 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-07-29 |
 | [A Familiar Opening](./practice/python/a-familiar-opening) | Python | Medium | 2026-07-28 |
