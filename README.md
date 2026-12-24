@@ -50,7 +50,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sandy_heron_7722), committ
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-07-29 |
 | [A Familiar Opening](./practice/python/a-familiar-opening) | Python | Medium | 2026-07-28 |
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-07-28 |
-| [The Complement Hunt](./practice/python/the-complement-hunt) | Python | Medium | 2026-07-27 |
+| [The Sum of Us](./practice/python/the-sum-of-us) | Python | Medium | 2026-07-27 |
 | [Early Murmurs](./practice/sql/early-murmurs) | SQL | Easy | 2026-07-27 |
 | [The Ones That Count](./practice/python/the-ones-that-count) | Python | Easy | 2026-07-26 |
 | [Never Just One](./practice/sql/never-just-one) | SQL | Medium | 2026-07-26 |
